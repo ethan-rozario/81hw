@@ -1,0 +1,38 @@
+      <html>
+        <body>
+            <button onclick="asscending()">asscending order </button>
+
+
+        <button onclick="decending()">decending order </button>
+
+        <p id="result"></p>
+        <p id="result1"></p>
+          <script>
+      var points = [95 , 54 , 51 ,98 , 74 ,21 ,65 ,52 ,84 ,14 ,85 ,24];
+
+function myfunction (num) {
+    return num * 10
+}
+var newarray = points.map(myfunction) ;
+
+document.getElementById("result1").innerHTML=newarray
+
+
+            document.getElementById("result").innerHTML=points ; 
+
+function asscending () {
+
+    points.sort(function(a,b ){return a - b})
+     document.getElementById("result").innerHTML=points ; 
+
+}
+function decending () {
+ 
+    points.sort(function(a,b ){return b - a})
+     document.getElementById("result").innerHTML=points ; 
+
+}
+
+          </script>
+        </body>
+      </html>
